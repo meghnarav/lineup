@@ -38,4 +38,4 @@ http://localhost:3000
 ---
 
 ## Copyright
-Copyright (c) 2026 Meghna Ravikumar. All rights reserved. No part of this software may be reproduced or distributed without permission.
+Copyright © 2027 Meghna Ravikumar. All rights reserved. No part of this software may be reproduced or distributed without permission.
